@@ -9,4 +9,4 @@ const shoeSchema = new mongoose.Schema({
     brand: { type: String }
 });
 
-module.exports = mongoose.model('Shoe', shoeSchema);
+module.exports = mongoose.models.Shoe || mongoose.model('Shoe', shoeSchema);

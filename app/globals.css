@@ -1,0 +1,28 @@
+:root {
+  --primary-color: #000000;
+  --secondary-color: #1e40af;
+  --text-color: #111111;
+  --text-light: #6b7280;
+  --bg-color: #ffffff;
+  --nav-height: 80px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: var(--font-poppins), 'Poppins', sans-serif;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+

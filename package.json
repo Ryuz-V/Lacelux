@@ -3,9 +3,12 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "node src/server.js",
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon src/server.js"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "dev:legacy": "nodemon src/server.js",
+    "start:legacy": "node src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
   "author": "",
@@ -21,11 +24,14 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.4",
     "mongose": "^0.0.2-security",
+    "next": "^16.3.3",
     "next-auth": "^4.24.15",
     "node-fetch": "^2.7.0",
     "puppeteer": "^25.3.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
     "user-agents": "^2.1.133"
   },
   "devDependencies": {

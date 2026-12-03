@@ -4,3 +4,4 @@ node_modules
 note.txt
 database
 *cookies.json*
+/.next
